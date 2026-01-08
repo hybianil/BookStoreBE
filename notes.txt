@@ -1,0 +1,241 @@
+         --SERVERS
+
+a server is a computer or a software program that listens to client request,process 
+and sends response
+
+=>
+store and manage data.
+Process Logic.
+Provide API'S
+
+1. IP Address
+
+   unique address of a system on network
+   eg:-192.168.1.10
+
+2.  Port
+
+    channels where server listens 
+    eg:-Node-3000/5000.
+
+3.  Protocols
+
+    A set of rule that defines that communication over internet should be done.
+
+1.  HTTP-Hypertext Transfer Protocols- Web related API communications.
+
+2.  HTTPS-Hypertext Transfer Protocol Secured - same as HTTP but encrypted 
+     uses ssl/tsl certificates.
+
+3.  SMTP-Simple Mail Transfer Protocol
+     used for sending mails.
+
+4.  FTP-File Transfer Protocol
+     used to upload and download files
+
+5.  SFTP-Secured File Transfer Protocol
+
+6.  DNS-Domain Name server
+     Connects IP Address with Domain Name
+
+->Types of SERVERS
+
+1.Database server:- To manage database 
+  eg:-MongoDb,Mysql.
+
+2.Application server:-For creating business logics 
+   eg:-Espress server
+
+3.Mail server:-For transfering mails.
+
+4.File server:-For transfering file.
+
+5.DNS server:-Domain-name server
+
+=>Node as a server
+
+* Node.js acts as a server by running Javascript code on a server to handle client 
+  requests,acting as backend for web applications.
+
+* Node doesnot supports Routing.
+
+* Middleware Control is limited in Node.
+
+* Node.js is a single threaded .
+
+* Node .js is non-blocking queue due to event loop architecture.
+
+=>Node js has mainly 3 modules
+
+1. Core modules-built in modules-http,fs,os modules.
+
+2.Local modules-Js files created by developers.
+
+3.npm modules-External modules like espress,cors.
+
+=> Express.js
+
+* Express.js is a minimal and flexible node.js web Application framework that Provides 
+  a list of features for building web and mobile applications easily.It simplifies the 
+  development of server-side applications by offering an easy-to-use API for routing ,
+  middleware,and HTTP utilities.
+
+
+  -> Database 
+
+   A database is an organised collection of data that can be store, managed and accessed,It allows applications to store data permanently.
+
+   -> Databases consists of collection of tables or document/collection.
+   -> Each Table/document contains fields(name,age etc...  )
+
+   -> Table - structured Databases
+   -> Document - Non structured/flexible Databases
+   
+
+   DBMS: Database Management system
+        :- Handles Query
+        :- Maintains security and Permisions
+        :-  Maintains Data Corruption
+
+        ->Types of Databases
+              
+                 1.Relational Databases (SQL-BASED)
+
+                 -> Data is stored in table with fixed schema
+                 -> SQL(structured Query Language) Queries are used to communicate with database
+
+                 eg:Mysql,PSQL,SQL server
+
+                 -> Maintains Strong Relartion using Foreign Keys.
+                  
+
+                 2.Non-Relational Database(No-sql based) 
+
+                 -> flexiable schema,stored as documents,key-value pairs,graphs
+
+                 -> Best for rapidly changing Data
+
+                 ->Best for Non-structured data
+
+                 ->Scalable,Large Scale applications
+
+                 -> Modern Applications require flexiable schema
+
+
+ ->MongoDb
+
+      MongoDb is a non Relational =,document based Data based
+
+       ->Datas are stored in JSON like format
+       -> BSON - Binary JSON
+       ->Introduced in 2007
+
+  -> Collections
+      -> Document
+           ->Fields 
+
+
+          A database contains multiple Collections
+          A collections contains multiple documents
+          A document contains multiple  fields.
+
+
+         MongoDb has how Interfaces
+
+          1.GUI
+          2.CLI - MongoDb Shell - Mongosh  
+
+         MongoDb commands
+
+            1.use -> used  to switch b/w db - use dbName
+            2.show collections
+            3.db.createcollection("collectionname") ->  to add new collections
+            4.db.collectionname.drop()-delete
+            5.db.collectionname.insertOne(json)
+            6.db.collectionname.find() - get all documents
+            7.db.collection.findOne({condition}) - get one document that satisfies the specif condition
+            8.db.collectionname.find({condition}) - get all documents that satisfies the secific condition
+            9.db.collectionname.insertMany([json])-insert multiple documents
+            10.db.deleteone({condition})
+            11.db.deleteMany({condition})
+            12.db.updateOne({query},{content...})
+
+
+            -> Operators in MongoDB
+                  
+                  1.It- less than 
+                  2.gt 
+                  3.eq 
+                  4.network
+                  5.gte - gt or eq
+                  6.lte 
+                  7.and
+                  8.or
+                  9.not 
+                  10.  set - sets or updates a fields
+                  11.unset - remove a field
+                  12.inc -  increments a number
+
+
+                 -> Middleware
+                   
+                    Middlewarwe in Express refers to functions that process requests before reaching the route handlers.these functions can modify the request and  response objects,end the request-response cycle, or call the next middleware function.
+                   
+
+           Advantage and disadvantage of react & solutions    
+           
+           Advantage and disadvantage of js & solutions      
+
+           
+           Advantage and disadvantage of node & solutions     
+
+
+ backend steps
+
+  1.npm init -y :- configuration command for package json
+  2.create  file
+  3.install express - npm i express
+  4.import express
+  5.create a server using express
+  6.install cors
+  7.import cors
+  8.allow the server use cors
+  9.allow the server t express.json middleware
+  10.declare  a Port
+  11.tell the server to listen the port 
+
+  MVC
+    
+     MvC is an short form for Model-view-controller.Its design pattern for software projects.
+     in MVC patterns,applications and its development are divided into three interconnected patterns
+
+     The advantages of this is it helps in focusing on a specific part of the application,the way information,the ways information,the ways information is presented to and accepeted ..
+
+     MVC promotes organized,maintainable,and Scalable code 
+       
+         Model : Represents the data of the application.it interacts with the database and process data independetly to the user Interfaces
+
+         controller: Acts as an intermediary between the Model an dthe View.It takes user input,interacts with model,and updates the view accordingly.
+
+         View: Handles the presentation layer of the application.it 
+
+
+
+         Mongoose 
+
+           Mongoose is a popular(ODM) object data modeling libary for MongoDB and Node.js that simplifies database intercations by providing a schema solutions to model application data
+
+
+           Bearer:
+             Bearer token is a security token used for authentication and authorization,allowing a client to access a protected resource without further identification.It works by including the token in the authorization HTTP header,which the server validates to grant access.The term "bearer" implies that possession of the token is sufficient to be granted access,much like a physical key or cash.
+
+
+
+             application/json : text content
+
+             mutlipart/formData - can contain text,files etc
+
+             1.convert the contents into a formData
+               
+
+               
